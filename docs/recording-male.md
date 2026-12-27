@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 843 recorded so far.
+For a man: these are the forms a man says. 0 of 857 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1033,3 +1033,22 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e4edfacb99` | telefon | TEH-leh-fon | name of a = a (letter) |  |
 | `2c7a1ccc2a` | Za vikend. | za VEE-kend. | example for a = a: At the weekend. |  |
 | `9a58ce56bb` | kolodvor | ko-LO-dvor | name of 1-2-3 (letter) |  |
+
+## Short texts
+
+| File name | Croatian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `6626fc9aaa` | otvoreno | o-TVO-reh-no | Signs in town: Open |  |
+| `209173cb24` | danas zatvoreno | DA-nas za-TVO-reh-no | Signs in town: Closed today |  |
+| `e6b60fee05` | WC | VEH-tseh | Signs in town: Toilet |  |
+| `a4ea4af8e0` | bok! oprosti, kasnim. | bok! o-PRO-stee, KAS-neem. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `f71a9f55b3` | jako pada kiša. | YA-ko PA-da KEE-sha. | A friend who's late: It's raining a lot. |  |
+| `489ae1a9ab` | u autobusu sam. | oo A-oo-to-boo-soo sam. | A friend who's late: I'm on the bus. |  |
+| `a9b4e375be` | za deset minuta sam u kafiću. | za DEH-set MEE-noo-ta sam oo KA-fee-choo. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `2b3648bf8d` | jako sam gladan! vidimo se! | YA-ko sam GLA-dan! VEE-dee-mo seh! | A friend who's late: I'm very hungry! See you soon! |  |
+| `34bc2b2c4d` | jednog dana Petra je išla na tržnicu. | YED-nog DA-na PEH-tra yeh EE-shla na TERZH-nee-tsoo. | The lost wallet: One day Petra went to the market. |  |
+| `3b46bd4fb9` | odjednom je rekla: "gdje je moj novčanik?" | o-DYED-nom yeh REH-kla: "gdyeh yeh moy nov-CHA-neek?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `e74a61f3ea` | bila je jako zabrinuta. | BEE-la yeh YA-ko ZA-bree-noo-ta. | The lost wallet: She was very worried. |  |
+| `d448d83fcc` | jedan čovjek je rekao: "je li ovo vaš novčanik?" | YEH-dan CHOV-yek yeh REH-ka-o: "yeh lee O-vo vash nov-CHA-neek?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `5f45620aa5` | "da! hvala!" rekla je Petra. | "da! HVA-la!" REH-kla yeh PEH-tra. | The lost wallet: “Yes! Thank you!” said Petra. |  |
+| `d0f202705e` | na kraju je bila sretna. "hvala Bogu!" | na KRA-yoo yeh BEE-la SRET-na. "HVA-la BO-goo!" | The lost wallet: In the end she was happy. “Thank God!” |  |
